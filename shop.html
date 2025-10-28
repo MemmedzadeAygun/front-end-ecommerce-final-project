@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/shop.css">
+    <title>Shop</title>
+</head>
+
+<body>
+    <header>
+        <div class="top-header">
+            <p>Summer Sale For All And Free Express Delivery - OFF 50%! Shop now</p>
+        </div>
+        <div class="bottom-header">
+            <div class="sub-header">
+                <div class="nav-bar">
+                    <div class="logo">
+                        <h5>E-commerce</h5>
+                    </div>
+                    <nav>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="./contact.html">Contact</a></li>
+                            <li><a href="./about.html">About</a></li>
+                            <li><a href="signup.html">Sign up</a></li>
+                            <button id="shop">Shop</button>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <div class="card-shopping">
+                        <img src="./image/shopping-cart.png" alt="">
+                    </div>
+                    <div class="profile">
+                        <img src="./image/istockphoto-1300845620-612x612.jpg" alt="">
+                        <p id="user_name">user</p>
+                    </div>
+                    <button id="logout-btn">Log out</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="sub-main">
+            <div class="left-side">
+                <div class="shop">
+                    <h2>Shop</h2>
+                    <input type="search" id="searchInput" placeholder="Search" oninput="searchProduct()">
+                    <h3>Category</h3>
+                </div>
+                <div class="rate">
+                    <h3>Rate</h3>
+                    <p><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                            class="fa-solid fa-star"></i> </p>
+                    <p><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i></p>
+                    <p><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                            class="fa-solid fa-star"></i></p>
+                    <p><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i></p>
+                    <p><i class="fa-solid fa-star"></i></p>
+                </div>
+            </div>
+            <div class="right-side">
+                <button>All products</button> <br>
+                <select name="" id="sortSelect">
+                    <option value="">Sort by</option>
+                    <option value="priceAsc">Price: Low to high</option>
+                    <option value="priceDesc">Price: high to Low</option>
+                </select>
+                <div class="products">
+                </div>
+                <div class="btn-groups">
+                    <button id="prev-btn">Əvvəlki</button>
+                    <span id="page-info"></span>
+                    <button id="next-btn">Sonrakı</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="sub-footer">
+            <div class="detail">
+                <h4>Exclusive</h4>
+                <p class="subscribe">Subscribe</p>
+                <p class="exclusive">Get 10% off your first order</p>
+                <input type="text"  placeholder="Enter your email" >
+            </div>
+            <div class="detail">
+                <h4>Support</h4>
+                <ul>
+                    <li>111 Bijoy sarani, Dhaka,  DH 1515, Bangladesh.</li>
+                    <li>exclusive@gmail.com</li>
+                    <li>+88015-88888-9999</li>
+                </ul>
+            </div>
+            <div class="detail">
+                <h4>Account</h4>
+                <ul>
+                    <li>My Account</li>
+                    <li>Login / Register</li>
+                    <li>Cart</li>
+                    <li>Wishlist</li>
+                    <li>Shop</li>
+                </ul>
+            </div>
+            <div class="detail">
+                <h4>Quick Link</h4>
+                <ul>
+                    <li>Privacy Policy</li>
+                    <li>Terms Of Use</li>
+                    <li>FAQ</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="./js/shop.js"></script>
+</body>
+
+</html>
